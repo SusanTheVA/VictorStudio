@@ -1,0 +1,15 @@
+Inputs: victor_json, brand.json, compliance.json
+
+Block if:
+- Missing required fields.
+- > length_seconds_max (trim with FFmpeg) or SRT missing.
+- hashtags count outside [hashtags_min, hashtags_max].
+- hard_block_regex matches AND meta.guarantee_ok == false.
+
+Warn (don’t block) if:
+- Script has numbers but no qualifier_words.
+- First beat arrives after 15 seconds (encourage earlier break).
+- More than one rhetorical question.
+
+If meta.require_disclosure == true:
+- Append disclosure to CAPTIONS ONLY (never burn into video).

@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "type": "object",
+  "required": [
+    "version",
+    "hook",
+    "script_60s",
+    "captions_srt",
+    "thumbnail_text",
+    "hashtags",
+    "ads_ready",
+    "meta"
+  ],
+  "properties": {
+    "version": { "const": "1.0" },
+    "hook": { "type": "string", "maxLength": 80 },
+    "script_60s": { "type": "string", "minLength": 60, "maxLength": 1200 },
+    "captions_srt": { "type": "string", "minLength": 10 },
+    "thumbnail_text": { "type": "string", "maxLength": 32 },
+    "hashtags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "ads_ready": { "type": "boolean" },
+    "meta": {
+      "type": "object",
+      "required": [
+        "pillar",
+        "hook_id",
+        "topic_slug",
+        "channel",
+        "allow_cta",
+        "guarantee_ok",
+        "guarantee_type",
+        "require_disclosure"
+      ],
+      "properties": {
+        "pillar": { "type": "string", "enum": ["BRRR","HMO","BTF","Off-Plan","1pct","QBInvest"] },
+        "hook_id": { "type": "string" },
+        "topic_slug": { "type": "string" },
+        "channel": { "type": "string", "enum": ["queensbridge","property_with_james"] },
+        "allow_cta": { "type": "boolean" },
+        "guarantee_ok": { "type": "boolean" },
+        "guarantee_type": { "type": "string", "enum": ["operational","service","none"] },
+        "require_disclosure": { "type": "boolean" }
+      }
+    }
+  },
+  "additionalProperties": false
+}

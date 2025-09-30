@@ -1,0 +1,50 @@
+{
+  "name": "Queensbridge Estates",
+  "colors": {
+    "primary": "#215F6C",
+    "secondary": "#0E2A32",
+    "accent": "#E6B400",
+    "surface": "#FFFFFF",
+    "text": "#222222"
+  },
+  "fonts": {
+    "heading": "Lora",
+    "body": "Arial Nova",
+    "fallback": "system-ui, Arial, sans-serif"
+  },
+  "tone": {
+    "professional": 0.8,
+    "friendly": 0.6,
+    "confident": 0.8,
+    "concise": 0.7
+  },
+
+  "assets": {
+    "endcard": "./brand/endcard.png",
+    "mark_square": "./brand/logo_mark_square.png",
+    "wordmark": "./brand/logo_wordmark.png"
+  },
+
+  "overlay": {
+    "video": {
+      "asset": "mark_square",
+      "position": "top-right",
+      "margin_px": 20,
+      "size_px": 200
+    },
+    "thumbnail": {
+      "asset": "wordmark",
+      "max_width_px": 900
+    }
+  },
+
+  "end_card": {
+    "file": "endcard",        // refers to assets.endcard
+    "duration_sec": 1.0
+  },
+
+  "channels": {
+    "queensbridge": { "cta_required": true },
+    "property_with_james": { "cta_every_n_posts": 3 }
+  }
+}

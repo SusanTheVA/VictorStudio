@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "andover-acq",
+    "type": "anecdote",
+    "one_liner": "We committed £2.5m in Andover because footfall + yields beat nearby hotspots.",
+    "use_when": ["Off-Plan","BTF"]
+  },
+  {
+    "slug": "refi-rule",
+    "type": "principle",
+    "one_liner": "Don’t buy for today’s yield; buy for tomorrow’s refinance options.",
+    "use_when": ["BRRR","Off-Plan"]
+  },
+  {
+    "slug": "hmo-ops",
+    "type": "anecdote",
+    "one_liner": "HMOs pencil when management is tight; voids & compliance are where deals go bad.",
+    "use_when": ["HMO"]
+  }
+]

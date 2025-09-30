@@ -1,0 +1,8 @@
+{
+  "hard_block_regex": "\\b(guaranteed|risk[-\\s]?free)\\b",
+  "qualifier_words": ["may","could","typically","historically","in our experience","often"],
+  "length_seconds_max": 60,
+  "hashtags_min": 3,
+  "hashtags_max": 5,
+  "quiet_hours": { "start": "19:00", "end": "09:00", "timezone": "Europe/London" }
+}

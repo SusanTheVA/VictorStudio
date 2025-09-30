@@ -1,0 +1,5 @@
+Before sending to HeyGen:
+- Replace `[PAUSE]` with ` … ` (ellipsis) or ` — ` (em-dash).
+- Replace `[EMPH]word[/EMPH]` with ALL CAPS for that word.
+- Replace `•` with a newline to create a clean beat.
+- Keep first 10–15 seconds to short sentences; add one extra comma before stats for a natural breath.

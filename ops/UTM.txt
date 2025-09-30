@@ -1,0 +1,14 @@
+# UTM & Naming Conventions
+
+**UTM fields**
+- utm_source: youtube | instagram | tiktok
+- utm_medium: social
+- utm_campaign: {pillar}-{topic_slug}-{yyyymmdd}
+- utm_content: {hook_id}-{variant}
+
+**Examples**
+- youtube / social / HMO-manchester-rent-q3-20250930 / stat-contrast-A
+- instagram / social / Off-Plan-andover-prelaunch-20251005 / story-B
+
+**Post naming**
+{channel}_{pillar}_{topicSlug}_{yyyymmdd}
